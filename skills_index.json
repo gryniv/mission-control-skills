@@ -1,0 +1,24 @@
+{
+  "skills": [
+    {
+      "path": "skills/conceptor",
+      "name": "Conceptor",
+      "description": "Builds basic concepts, product structures, offers, and rough briefs from raw ideas."
+    },
+    {
+      "path": "skills/seo-writer",
+      "name": "SEO Writer",
+      "description": "Creates SEO article outlines, drafts, metadata, and FAQ sections."
+    },
+    {
+      "path": "skills/reviewer",
+      "name": "Reviewer",
+      "description": "Critically reviews concepts, drafts, and deliverables; finds weaknesses and suggests fixes."
+    },
+    {
+      "path": "skills/coder",
+      "name": "Coder",
+      "description": "Produces implementation plans, code scaffolds, and test-first engineering drafts."
+    }
+  ]
+}
